@@ -1,0 +1,33 @@
+/workspaces/HRSys
+├── OVERVIEW.md
+├── QUICKSTART.md
+├── README.md
+├── STRUCTURE.txt
+├── TECHNICAL_SPEC.md
+├── backend
+│   ├── auth.py
+│   ├── database.py
+│   ├── init_db.py
+│   ├── main.py
+│   ├── models.py
+│   ├── requirements.txt
+│   ├── schemas.py
+│   └── utils.py
+├── frontend
+│   ├── index.html
+│   ├── package.json
+│   ├── src
+│   │   ├── App.tsx
+│   │   ├── components
+│   │   ├── contexts
+│   │   ├── index.css
+│   │   ├── main.tsx
+│   │   ├── pages
+│   │   └── services
+│   ├── tsconfig.json
+│   ├── tsconfig.node.json
+│   └── vite.config.ts
+├── install.bat
+└── install.sh
+
+8 directories, 23 files
